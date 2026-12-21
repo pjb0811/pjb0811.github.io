@@ -1,5 +1,11 @@
 # pjb0811.github.io
 
+## 0.2.5
+
+### Patch Changes
+
+- 9d5c780: Update `@jbpark/ui-kit` to 11.0.0. The footer no longer overlaps the last project card when the content is taller than the window.
+
 ## 0.2.4
 
 ### Patch Changes
