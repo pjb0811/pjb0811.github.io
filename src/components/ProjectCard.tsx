@@ -1,7 +1,7 @@
-import Card from '@jbpark/ui-kit/Card';
-import Space from '@jbpark/ui-kit/Space';
-import Tag from '@jbpark/ui-kit/Tag';
-import Typography from '@jbpark/ui-kit/Typography';
+import { Card } from '@jbpark/ui-kit/Card';
+import { Space } from '@jbpark/ui-kit/Space';
+import { Tag } from '@jbpark/ui-kit/Tag';
+import { Typography } from '@jbpark/ui-kit/Typography';
 
 import type { Project } from '../data/projects';
 
